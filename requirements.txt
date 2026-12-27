@@ -1,0 +1,12 @@
+streamlit
+google-generativeai
+langgraph
+langchain
+langchain-core
+mcp
+httpx
+requests
+python-dotenv
+pydantic
+uvicorn
+fastapi
